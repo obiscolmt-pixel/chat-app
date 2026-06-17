@@ -22,8 +22,9 @@ const App = () => {
   console.log({ onlineUsers });
 
   useEffect(() => {
-    checkAuth()
-  }, [checkAuth]);
+  checkAuth();
+}, []);
+  
 
   console.log({ authUser });
 
